@@ -32,10 +32,26 @@ Welcome to the Lab-3 wiki!
 
 **7. Verifique que se hayan creado y configurado correctamente las VLANs. ¿Qué comando CISCO debe utilizar? Capture la verificación realizada.**
 
+<img width="729" alt="Capture d’écran 2022-10-14 à 23 22 28" src="https://user-images.githubusercontent.com/78422799/195968481-d85464fb-7faf-498b-984e-986d0ee9acfa.png">
+
 **8. Configure la comunicación interVLANs en la topología de red. ¿En qué interface del router se debe configurar? ¿Cuántas subinterfaces se deben crear y configurar? ¿Qué protocolo de encapsulamiento se debe configurar?**
+
+<img width="303" alt="Capture d’écran 2022-10-14 à 23 23 57" src="https://user-images.githubusercontent.com/78422799/195968528-3f035234-9d74-437e-9009-7c853cf93d5e.png">
+
 
 **9. Verifique que haya conectividad entre las PCs pertenecientes a la misma VLAN. ¿Qué comandos TCP/IP debe utilizar? ¿Los PCs tienen conectividad con su puerta de enlace? ¿Por qué? ¿Existe conectividad entre PCs pertenecientes a VLAN distintas? ¿Por qué? Capture la verificación realizada.**
 
+<img width="654" alt="Capture d’écran 2022-10-14 à 23 25 05" src="https://user-images.githubusercontent.com/78422799/195968573-fb2d9f31-4f65-4e8b-9f98-88b0d81fab98.png">
+
+Los pcs que están en la misma VLAN pueden establecer conexión, mientras que los que están en diferente VLAN no pueden establecer una conexión.
+
 **10. Verifique que sea posible hacer Telnet desde un PC a los demás switches y al router. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.**
 
+
+
 **11. Analice el tráfico generado en la LAN al verificar la conectividad de un PC a otro y de un PC al gateway. Adicionalmente, entre dos PCs pertenecientes a VLANs distintas. Justifique su análisis utilizando capturas con el simulador de Cisco Packet Tracer (vista simulación).**
+
+![WhatsApp Image 2022-10-14 at 23 30 48](https://user-images.githubusercontent.com/78422799/195968759-f80e8b1f-40b9-4c9c-9f0b-4ed889818889.jpeg)
+
+![WhatsApp Image 2022-10-14 at 23 31 13](https://user-images.githubusercontent.com/78422799/195968782-98d9e404-9468-45a4-965c-aa48877fb538.jpeg)
+
