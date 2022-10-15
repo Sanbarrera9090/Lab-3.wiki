@@ -22,7 +22,7 @@ Welcome to the Lab-3 wiki!
 
 **5. Verifique que se haya asignado correctamente las direcciones IP a cada una de las interfaces NIC de los PCs. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada.**
 
-![Uploading Capture d’écran 2022-10-14 à 23.14.09.png…]()
+<img width="915" alt="Capture d’écran 2022-10-14 à 23 14 09" src="https://user-images.githubusercontent.com/78422799/195968365-18282817-190b-44c0-be80-271c6fed05b2.png">
 
 
 **6. Cree y configure las VLANs de acuerdo con el procedimiento desarrollado en clase y según la asignación de VLAN mostrada en la Tabla 1.**
