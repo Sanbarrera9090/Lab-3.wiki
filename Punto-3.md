@@ -1,1 +1,0 @@
-Una vez planteada la división en subredes, construya la tabla de direccionamiento de toda la topología de red, teniendo en cuenta la siguiente estructura: Dispositivo - Interfaz - Direccion IP - Mascara de subred - Puerto de enlace (GW).
