@@ -1,6 +1,6 @@
 Welcome to the Lab-3 wiki!
 
-[Video](https://unisabanaedu-my.sharepoint.com/personal/cristianrosu_unisabana_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fcristianrosu%5Funisabana%5Fedu%5Fco%2FDocuments%2FRecordings%2FCall%20with%20Martinez%20and%201%20other%2D20221014%5F234905%2DMeeting%20Recording%2Emp4&ga=1)`
+[Video](https://unisabanaedu-my.sharepoint.com/personal/cristianrosu_unisabana_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fcristianrosu%5Funisabana%5Fedu%5Fco%2FDocuments%2FRecordings%2FCall%20with%20Martinez%20and%201%20other%2D20221014%5F234905%2DMeeting%20Recording%2Emp4&ga=1)
 
 **1. Monte la topología lógica en la sala de redes emulado (topología física) en CISCO Packet Tracer. Utilice los modelos de Switch CISCO Serie 2960 y Router Cisco 2811.**
 
