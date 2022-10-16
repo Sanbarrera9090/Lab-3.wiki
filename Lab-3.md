@@ -16,6 +16,8 @@ Welcome to the Lab-3 wiki!
 
 **4.Realice la configuración básica de los switches y router CISCO de acuerdo con el procedimiento o lista de pasos propuestos en las lecturas recomendadas. Asigne manualmente a cada una de las interfaces de red las direcciones IP de acuerdo a la tabla de direccionamiento construida en el paso anterior.**
 
+![Captura de pantalla 2022-10-15 235504](https://user-images.githubusercontent.com/98998448/196018801-9609ce90-ed82-4365-99d4-6ba82814480f.png)
+
 <img width="451" alt="Capture d’écran 2022-10-14 à 23 16 02" src="https://user-images.githubusercontent.com/78422799/195968330-c0bf679d-89cf-475a-ad69-65b7a7f3a8fa.png">
 
 <img width="456" alt="Capture d’écran 2022-10-14 à 23 16 57" src="https://user-images.githubusercontent.com/78422799/195968325-c37b7fb0-7c54-4498-91a5-d0995491dfd3.png">
