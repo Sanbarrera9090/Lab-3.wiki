@@ -10,7 +10,9 @@ Welcome to the Lab-3 wiki!
 
 <img width="591" alt="Capture d’écran 2022-10-14 à 23 02 34" src="https://user-images.githubusercontent.com/78422799/195967916-116586db-f650-478c-9244-be758ffcab7d.png">
 
+
 **3. Una vez planteada la división en subredes, construya la tabla de direccionamiento de toda la topología de red, teniendo en cuenta la siguiente estructura:**
+![Captura de pantalla 2022-10-15 235716](https://user-images.githubusercontent.com/98998448/196018866-33e5c577-9bb7-4833-bc32-70abd558c99a.png)
 
 <img width="473" alt="Capture d’écran 2022-10-14 à 23 01 20" src="https://user-images.githubusercontent.com/78422799/195967872-bd25a80a-9426-4d6d-a620-43e907b9e6c4.png">
 
